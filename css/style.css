@@ -1,10 +1,21 @@
+
 /* Added comments to help teammates understand my thought process or why i added it */
+
+/* General styling */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
     background-color: #F4EBDD;
     color: #292B26;
     margin: 0;
+    line-height: 1.6;
 }
 
 h1, h2, h3 {
@@ -24,57 +35,61 @@ h3 {
     color: #292B26;
 }
 
+img {
+    max-width: 100%;
+}
 
-/*
-site navigation
-- align items makes it so the olive and ember link and the otehr links are centered
-- padding was just a visula choice (the background color of the padding)
-- display is so that olive garden and the links are not stacked
-*/
+/* Site navigation */
 
 .site-nav {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
     background-color: #596448;
-    padding: 10px;
+    padding: 10px 25px;
     font-size: 17px;
 }
 
-
-/*
--Nav links covers links of the page (to go to different page)
-- list style type none makes it so that it removes the point form.
-- display makes it so that it is not stacked up against eachotehr
-*/
+/* Navigation links */
 
 .nav-links {
     list-style-type: none;
     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
 }
 
-/*
-sita nav a is the logog/thetitle
-- color handles the color
-- I juts used padding left to adjust th epositioning of the text (casue lowkey dont know how to move the txt for the site navigation section
-- text decoration was to remove the underline on the link
-*/
+/* Logo and navigation links */
 
 .site-nav a {
     color: #F4EBDD;
-    padding-left: 70px;
-    padding-right: 70px;
+    padding: 8px 15px;
     font-family: 'Playfair Display', serif;
     text-decoration: none;
 }
 
-/* added this to make it change color when you hover */
+/* Hover effect */
 
 .site-nav a:hover {
     color: #BC7052;
     text-decoration: underline;
 }
 
-/* added text deco to none so taht there is no underline by default */
+/* Menu navigation */
+
+.menu-nav {
+    background-color: #596448;
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
 
 .menu-nav a {
     color: #F4EBDD;
@@ -86,40 +101,47 @@ sita nav a is the logog/thetitle
     color: #BC7052;
 }
 
-.menu-nav {
+/* Menu section navigation */
+
+header > nav:not(.site-nav) {
     background-color: #596448;
-    padding: 20px;
-    justify-content: center;
+    padding: 15px 20px;
     display: flex;
-    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
 }
+
+header > nav:not(.site-nav) a {
+    color: #F4EBDD;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+}
+
+header > nav:not(.site-nav) a:hover {
+    color: #BC7052;
+}
+
+/* Menu introduction */
 
 .menu-intro {
     text-align: center;
+    padding: 30px 20px;
 }
-
-/* margin left and right was just to center the h2 (cause it wasnt centering with text-align for some reason). Margin left and right auto just centers it automatically by the way.*/
-
-/*nevermind it was becasue h2 was a child so text align only centers the text within the parent and not outside of it whoops*/
 
 .menu-intro h2 {
     border-bottom: 2px solid #BC7052;
-    width: 500px;
-    margin-left: auto;
-    margin-right: auto;
+    width: min(100%, 500px);
+    margin: 0 auto 15px;
+    padding-bottom: 10px;
 }
 
-/*
-main h2 {
-    color: #596448;
-    border-bottom: 2px solid #BC7052;
-}
-*/
+/* General article styling */
+
 article p {
     color: #292B26;
 }
-
-
 
 .price {
     color: #596448;
@@ -127,165 +149,125 @@ article p {
     font-size: 20px;
 }
 
+/* Sticky header */
+
 header {
     position: sticky;
     top: 0;
+    z-index: 100;
 }
 
-/* featured stuff */
+/* Common layout for all menu sections */
 
-#featured-dishes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-    justify-content: center;
-}
-
-.featured-card {
-    flex: 1;
-    padding: 15px;
-    box-sizing: border-box;
-}
-
-.featured-card img {
-    width: 100%;
-    height: 220px;
-}
-
-/* the reason the margin was 500 px was becasue when i put it to auto the layout/cards were our of place and looked really really uneven. So i decided to mess with the size of the margin (i was thinking of forcing the cards to shift right so that it can reset back to its original area.
-
-/* also the thing was copy and pasted from the intro h2 thingy*/
-
-/* also i added border top becasue i thought it would look cooler lol*/
-
-#featured-dishes h2 {
-    width: 25%;
-    border-top: 2px solid #BC7052;
-    border-bottom: 2px solid #BC7052;
-    margin-left: 500px;
-    margin-right: 500px;
-}
-
-/* appetizer stuff */
-
-#appetizers {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 5%;
-    justify-content: center;
-}
-
-/* added margin here becasue of how uneven it looked originally*/
-
-.appetizers-card {
-    flex: 1;
-    padding: 15px;
-    box-sizing: border-box;
-    margin-left: 8%;
-}
-
-
-.appetizers-card img {
-    width: 75%;
-    height: 250px;
-    object-fit: cover;
-}
-
-#appetizers h2 {
-    width: 25%;
-    border-top: 2px solid #BC7052;
-    border-bottom: 2px solid #BC7052;
-    margin-left: 500px;
-    margin-right: 500px;
-}
-
-/* main dish stuff */
-/* most of the stuff below were just copy and pasted from the feature dishes css stuff */
-
-#main-course {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10%;
-    justify-content: center;
-}
-
-.main-course-card {
-    flex: 0;
-    padding: 15px;
-    box-sizing: border-box;
-}
-
-.main-course img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-}
-
-#main-course h2 {
-    width: 25%;
-    border-top: 2px solid #BC7052;
-    border-bottom: 2px solid #BC7052;
-    margin-left: 500px;
-    margin-right: 500px;
-}
-
-/*salad stuff */
-
-#salads {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10%;
-    justify-content: center;
-}
-
-.salads-card {
-    flex: 0;
-    padding: 15px;
-    box-sizing: border-box;
-}
-
-.salads img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-#salads h2 {
-    width: 25%;
-    border-top: 2px solid #BC7052;
-    border-bottom: 2px solid #BC7052;
-    margin-left: 500px;
-    margin-right: 500px;
-}
-
-/* beverages stuff */
-
+#featured-dishes,
+#appetizers,
+#main-course,
+#salads,
 #beverages {
     display: flex;
     flex-wrap: wrap;
-    gap: 10%;
     justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 25px 4%;
+    scroll-margin-top: 100px;
 }
 
-.beverages-card {
-    flex: 0;
+/* Section headings */
+
+#featured-dishes h2,
+#appetizers h2,
+#main-course h2,
+#salads h2,
+#beverages h2 {
+    flex: 0 0 100%;
+    width: 100%;
+    border-top: 2px solid #BC7052;
+    border-bottom: 2px solid #BC7052;
+    margin: 0 0 15px;
+    padding: 8px;
+}
+
+/* Featured dishes */
+
+.featured-card {
+    flex: 0 1 360px;
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
     padding: 15px;
-    box-sizing: border-box;
 }
 
-.beverages img {
+/* Featured images */
+
+.featured-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Appetizers */
+
+.dish-card,
+.appetizers-card {
+    flex: 0 1 360px;
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Appetizer images */
+
+.dish-card img,
+.appetizers-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Main course */
+
+.main-course-card {
+    flex: 0 1 360px;
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
+    padding: 15px;
+}
+
+/* Main course images */
+
+.main-course-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Salads and bowls */
+
+#salads .salads-card img {
     width: 100%;
     height: 220px;
     object-fit: cover;
 }
 
-#beverages h2 {
-    width: 25%;
-    border-top: 2px solid #BC7052;
-    border-bottom: 2px solid #BC7052;
-    margin-left: 500px;
-    margin-right: 500px;
+/* Beverages */
+
+#beverages .beverages-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
 }
+
+/* Footer */
 
 footer {
     background-color: #292B26;
@@ -298,3 +280,110 @@ footer p {
     color: #F4EBDD;
 }
 
+/* Tablet responsive layout */
+
+@media (max-width: 900px) {
+
+    #featured-dishes,
+    #appetizers,
+    #main-course,
+    #salads,
+    #beverages {
+        padding: 20px 3%;
+        gap: 15px;
+    }
+
+    .site-nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 600px) {
+
+    .site-nav {
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .site-nav a {
+        padding: 6px;
+    }
+
+    .menu-nav,
+    header > nav:not(.site-nav) {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    #featured-dishes,
+    #appetizers,
+    #main-course,
+    #salads,
+    #beverages {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .featured-card,
+    .dish-card,
+    .appetizers-card,
+    .main-course-card,
+    .salads-card,
+    .beverages-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .featured-card img,
+    .dish-card img,
+    .appetizers-card img,
+    .main-course-card img {
+        height: 220px;
+    }
+
+    .menu-intro {
+        padding: 20px 15px;
+    }
+
+}
+
+/* Center single-item sections */
+
+#salads .salads-card,
+#beverages .beverages-card {
+    flex: 0 1 360px;
+    max-width: 360px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Center images */
+
+#salads .salads-card img,
+#beverages .beverages-card img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Center captions and descriptions */
+
+#salads .salads-card h3,
+#salads .salads-card p,
+#beverages .beverages-card h3,
+#beverages .beverages-card p {
+    text-align: center;
+}
