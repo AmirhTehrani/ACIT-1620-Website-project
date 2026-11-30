@@ -1,9 +1,433 @@
-/* Olive & Ember Project - Starter Styles */
+/* Olive & Ember - Shared Styles + Home Page */
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #F4EBDD;
+    color: #292B26;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+h1, h2 {
+    color: #596448;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+h3 {
+    color: #292B26;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Main navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header nav[aria-label="Main navigation"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #596448;
+    padding: 12px 30px;
+    font-size: 17px;
+}
+
+header nav .logo {
+    color: #F4EBDD;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
     margin: 0;
     padding: 0;
 }
 
-/* Add your styles here */
+header nav ul a {
+    color: #F4EBDD;
+    font-family: 'Playfair Display', serif;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+header nav ul a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+/* Hero section */
+
+
+/* Hero section */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 25px;
+
+    background-image:
+        linear-gradient(
+            rgba(30, 35, 25, 0.55),
+            rgba(30, 35, 25, 0.55)
+        ),
+        url("../images/hero-restaurant.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #F4EBDD;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+    transform: translateY(55px);
+}
+
+.hero-subtitle {
+    color: #E2B99F;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    color: #F4EBDD;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    color: #F4EBDD;
+}
+
+/* Hero buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #BC7052;
+    color: #FFFFFF;
+    text-decoration: none;
+    border: 2px solid #BC7052;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+    border-color: #F4EBDD;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #F4EBDD;
+    border-color: #F4EBDD;
+}
+
+.btn-outline:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+}
+
+/* Introduction section */
+
+.introduction {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.introduction h2 {
+    margin-bottom: 25px;
+}
+
+.introduction p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.introduction > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #596448;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #BC7052;
+    padding-bottom: 5px;
+}
+
+.introduction > a:hover {
+    color: #BC7052;
+}
+
+/* Featured dishes section */
+
+.featured-dishes {
+    padding: 65px 4%;
+    text-align: center;
+    background-color: #EEE5D5;
+}
+
+.featured-dishes > h2 {
+    margin-bottom: 10px;
+}
+
+.featured-dishes > p {
+    margin-bottom: 35px;
+}
+
+/* Dish cards layout */
+
+.dishes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+.dish-card {
+    flex: 0 1 340px;
+    max-width: 340px;
+    min-width: 0;
+    padding: 15px;
+    background-color: #F4EBDD;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.dish-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.dish-card h3 {
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+.dish-card p {
+    font-size: 15px;
+}
+
+/* View full menu link */
+
+.featured-dishes > a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #596448;
+    color: #F4EBDD;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.featured-dishes > a:hover {
+    background-color: #BC7052;
+}
+
+/* Reservation section */
+
+.reservation {
+    padding: 85px 25px;
+    text-align: center;
+    background-color: #596448;
+    color: #F4EBDD;
+}
+
+.reservation h2 {
+    color: #F4EBDD;
+    margin-bottom: 25px;
+}
+
+.reservation p {
+    max-width: 700px;
+    margin: 12px auto;
+    color: #F4EBDD;
+}
+
+.reservation a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 30px;
+    background-color: #BC7052;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.reservation a:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+}
+
+/* Footer */
+
+footer {
+    background-color: #292B26;
+    color: #F4EBDD;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #F4EBDD;
+    margin: 0;
+}
+
+/* Tablet responsive layout */
+
+@media (max-width: 900px) {
+
+    header nav[aria-label="Main navigation"] {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav ul {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .introduction {
+        padding: 60px 25px;
+    }
+
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 600px) {
+
+    header nav[aria-label="Main navigation"] {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    header nav ul {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    header nav .logo {
+        font-size: 21px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 18px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .introduction {
+        padding: 50px 20px;
+    }
+
+    .featured-dishes {
+        padding: 45px 15px;
+    }
+
+    .dishes-container {
+        gap: 18px;
+    }
+
+    .dish-card {
+        flex: 1 1 100%;
+        max-width: 400px;
+    }
+
+    .reservation {
+        padding: 55px 20px;
+    }
+
+}
+
+/* Hover effect for featured dish cards, I used ai for this part */
+
+.dish-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
