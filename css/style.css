@@ -10,10 +10,6 @@ body {
     background-color: #F4EBDD;
 }
 
-h1 {
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 6);
-}
-
 h1, h2 {
     font-family: Poppins;
 }
@@ -188,6 +184,7 @@ h1 {
     font-family: Poppins, sans-serif;
     font-size: 50px;
     margin: 0;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 6);
 }
 
 .hero {
@@ -252,7 +249,7 @@ h1 {
     background-color: #EEE5D5;
 }
 
-.restaurant-location h2 {
+.restaurant-location {
     font-family: 'Playfair Display', serif;
     color: #596448;
     font-size: 28px;
