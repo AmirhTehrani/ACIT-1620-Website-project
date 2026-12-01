@@ -64,6 +64,14 @@ header nav .logo {
     font-size: 23px;
     font-weight: 700;
     text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav .logo img {
+    width: 45px;
+    height: 45px;
 }
 
 header nav ul {
