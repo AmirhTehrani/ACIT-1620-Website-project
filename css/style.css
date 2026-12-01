@@ -3,6 +3,7 @@ header {
     top: 0;
     background: #596448;
     width: 100%;
+    z-index: 2;
 }
 
 body {
