@@ -1,9 +1,329 @@
-/* Olive & Ember Project - Starter Styles */
+header {
+    position: sticky;
+    top: 0;
+    background: #596448;
+    width: 100%;
+}
 
 body {
-    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #F4EBDD;
+}
+
+h1, h2 {
+    font-family: Poppins;
+}
+
+/* Restaurant Hours Table */
+
+table {
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto 60px;
+    border-collapse: collapse;
+    background-color: #EEE5D5;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    border: none;
+}
+
+.restaurant-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #596448;
+    padding: 20px;
+}
+
+table th {
+    background-color: #596448;
+    color: #F4EBDD;
+    padding: 15px;
+    border: 1px solid #596448;
+}
+
+table td {
+    color: #292B26;
+    padding: 13px;
+    border: 1px solid #D8CCB9;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #F4EBDD;
+}
+
+table tbody tr:hover {
+    background-color: #E2D6C4;
+}
+
+/* Help cards */
+
+.help-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.help-card {
+    flex: 1 1 300px;
+    padding: 25px;
+    background-color: #EEE5D5;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.help-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.help-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #596448;
+    font-size: 24px;
+}
+
+.help-card p {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.help-card .apply-btn {
+    display: inline-block;
+    background-color: #596448;
+    color: #F4EBDD;
+    padding: 11px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Poppins', Arial, sans-serif;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.help-card .apply-btn:hover {
+    background-color: #BC7052;
+}
+
+.day-column {
+    border-right: 1px solid;
+}
+
+.nav-links {
+    background: #596448;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #596448;
+    padding: 12px 30px;
+    font-size: 17px;
+}
+
+.site-nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #F4EBDD;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav .logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
     margin: 0;
     padding: 0;
 }
 
-/* Add your styles here */
+.site-nav .nav-links a {
+    color: #F4EBDD;
+    font-family: 'Playfair Display', serif;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-nav .nav-links a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+.restaurant-background {
+    position: relative;
+}
+
+
+/* Used as w3c schools as reference guide on how to center text on top of an image. https://www.w3schools.com/howto/howto_css_image_text.asp */
+h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: Poppins, sans-serif;
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero {
+    position: relative;
+    aspect-ratio: 4 / 1;
+    min-height: 0;
+    width: 100%;
+    background-image: url("../images/restaurant_image.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Contact information */
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.contact-block {
+    flex: 1 1 350px;
+    padding: 30px;
+    background-color: #EEE5D5;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.contact-block h2 {
+    color: #596448;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+.contact-block p {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #292B26;
+}
+
+.contact-block a {
+    color: #596448;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-block a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+/* Restaurant Location */
+
+.restaurant-location {
+    text-align: center;
+    padding: 45px 20px;
+    margin: 40px auto;
+    background-color: #EEE5D5;
+}
+
+.restaurant-location h2 {
+    font-family: 'Playfair Display', serif;
+    color: #596448;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.restaurant-location address {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-style: normal;
+    line-height: 2;
+    color: #292B26;
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: #292B26;
+    color: #F4EBDD;
+    text-align: center;
+    padding: 20px;
+}
+
+.site-footer p {
+    margin: 0;
+    color: #F4EBDD;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .site-nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .help-cards {
+        gap: 15px;
+    }
+
+    .contact-details {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: clamp(18px, 5vw, 30px);
+    }
+
+    .hero {
+        aspect-ratio: 2 / 1;
+    }
+
+    .contact-block,
+    .help-card {
+        flex: 1 1 100%;
+    }
+
+    table {
+        width: 95%;
+        font-size: 13px;
+    }
+
+    .restaurant-location {
+        padding: 30px 15px;
+    }
+}
