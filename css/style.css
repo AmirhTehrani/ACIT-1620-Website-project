@@ -73,6 +73,19 @@ img {
     text-decoration: none;
 }
 
+/* Logo */
+
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
 /* Hover effect */
 
 .site-nav a:hover {
@@ -155,6 +168,11 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
+}
+
+/* Enlarge food images when hovered */
+main article img:hover {
+    transform: scale(1.05);
 }
 
 /* Common layout for all menu sections */
