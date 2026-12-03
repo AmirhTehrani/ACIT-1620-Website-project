@@ -1,7 +1,9 @@
 
-/* Olive & Ember - About Page Styles */
+/* Olive & Ember - Shared Website Styles */
 
-/* General styling */
+/* ========================================
+   1. General Styling
+======================================== */
 
 * {
     box-sizing: border-box;
@@ -13,17 +15,45 @@ html {
 
 body {
     margin: 0;
+    padding: 0;
     font-family: 'Poppins', Arial, sans-serif;
     background-color: #F4EBDD;
     color: #292B26;
     line-height: 1.6;
 }
 
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+h1,
+h2 {
+    color: #596448;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+h3 {
+    color: #292B26;
+}
+
 img {
     max-width: 100%;
 }
 
-/* Main Navigation */
+a {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+
+/* ========================================
+   2. Main Navigation
+======================================== */
 
 body > header {
     position: sticky;
@@ -56,8 +86,8 @@ body > header {
 }
 
 .site-nav .logo img {
-    width: 42px;
-    height: 42px;
+    width: 45px;
+    height: 45px;
     object-fit: contain;
 }
 
@@ -72,6 +102,7 @@ body > header {
     gap: 25px;
     margin: 0;
     padding: 0;
+    background: transparent;
 }
 
 .site-nav .nav-links a {
@@ -79,7 +110,6 @@ body > header {
     font-family: 'Playfair Display', serif;
     text-decoration: none;
     padding: 8px 15px;
-    transition: color 0.3s ease;
 }
 
 .site-nav .nav-links a:hover {
@@ -87,7 +117,408 @@ body > header {
     text-decoration: underline;
 }
 
-/* About section */
+
+/* ========================================
+   3. Home Page - Hero Section
+======================================== */
+
+.hero {
+    position: relative;
+    min-height: 580px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 25px;
+    background-image: url("../images/restaurant_image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #F4EBDD;
+}
+
+/* Home page hero */
+
+.hero:has(.hero-content) {
+    background-image:
+        linear-gradient(
+            rgba(30, 35, 25, 0.55),
+            rgba(30, 35, 25, 0.55)
+        ),
+        url("../images/hero-restaurant.png");
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+    transform: translateY(55px);
+}
+
+.hero-subtitle {
+    color: #E2B99F;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero .hero-content h1 {
+    color: #F4EBDD;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    color: #F4EBDD;
+}
+
+/* Contact page hero heading */
+
+.hero > h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    padding: 10px;
+    color: #FFFFFF;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: clamp(24px, 5vw, 50px);
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    margin: 0;
+}
+
+
+/* ========================================
+   4. Home Page - Hero Buttons
+======================================== */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #BC7052;
+    color: #FFFFFF;
+    text-decoration: none;
+    border: 2px solid #BC7052;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+    border-color: #F4EBDD;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #F4EBDD;
+    border-color: #F4EBDD;
+}
+
+.btn-outline:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+}
+
+
+/* ========================================
+   5. Home Page - Introduction
+======================================== */
+
+.introduction {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.introduction h2 {
+    margin-bottom: 25px;
+}
+
+.introduction p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.introduction > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #596448;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #BC7052;
+    padding-bottom: 5px;
+}
+
+.introduction > a:hover {
+    color: #BC7052;
+}
+
+
+/* ========================================
+   6. Home Page - Featured Dishes
+======================================== */
+
+.featured-dishes {
+    padding: 65px 4%;
+    text-align: center;
+    background-color: #EEE5D5;
+}
+
+.featured-dishes > h2 {
+    margin-bottom: 10px;
+}
+
+.featured-dishes > p {
+    margin-bottom: 35px;
+}
+
+.dishes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+.dish-card {
+    flex: 0 1 340px;
+    max-width: 340px;
+    min-width: 0;
+    padding: 15px;
+    background-color: #F4EBDD;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.dish-card h3 {
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+.dish-card p {
+    font-size: 15px;
+}
+
+.dish-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.featured-dishes > a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #596448;
+    color: #F4EBDD;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.featured-dishes > a:hover {
+    background-color: #BC7052;
+}
+
+
+/* ========================================
+   7. Home Page - Reservation
+======================================== */
+
+.reservation {
+    padding: 85px 25px;
+    text-align: center;
+    background-color: #596448;
+    color: #F4EBDD;
+}
+
+.reservation h2 {
+    color: #F4EBDD;
+    margin-bottom: 25px;
+}
+
+.reservation p {
+    max-width: 700px;
+    margin: 12px auto;
+    color: #F4EBDD;
+}
+
+.reservation a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 30px;
+    background-color: #BC7052;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.reservation a:hover {
+    background-color: #F4EBDD;
+    color: #596448;
+}
+
+
+/* ========================================
+   8. Menu Page - Introduction
+======================================== */
+
+.menu-intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.menu-intro h2 {
+    border-bottom: 2px solid #BC7052;
+    width: min(100%, 500px);
+    margin: 0 auto 15px;
+    padding-bottom: 10px;
+}
+
+
+/* ========================================
+   9. Menu Page - Category Navigation
+======================================== */
+
+.menu-nav {
+    background-color: #596448;
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu-nav a {
+    color: #F4EBDD;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+}
+
+.menu-nav a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   10. Menu Page - Menu Sections
+======================================== */
+
+#featured-dishes,
+#appetizers,
+#main-course,
+#salads,
+#beverages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 25px 4%;
+    scroll-margin-top: 110px;
+}
+
+/* Menu section headings */
+
+#featured-dishes h2,
+#appetizers h2,
+#main-course h2,
+#salads h2,
+#beverages h2 {
+    flex: 0 0 100%;
+    width: 100%;
+    border-top: 2px solid #BC7052;
+    border-bottom: 2px solid #BC7052;
+    margin: 0 0 15px;
+    padding: 8px;
+}
+
+/* Menu cards */
+
+.featured-card,
+.appetizers-card,
+.main-course-card,
+.salads-card,
+.beverages-card {
+    flex: 0 1 360px;
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
+    padding: 15px;
+    margin: 0;
+    text-align: center;
+}
+
+/* Menu images */
+
+.featured-card img,
+.appetizers-card img,
+.main-course-card img,
+.salads-card img,
+.beverages-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.featured-card img:hover,
+.appetizers-card img:hover,
+.main-course-card img:hover,
+.salads-card img:hover,
+.beverages-card img:hover {
+    transform: scale(1.03);
+}
+
+/* Menu descriptions and prices */
+
+#featured-dishes article p,
+#appetizers article p,
+#main-course article p,
+#salads article p,
+#beverages article p {
+    color: #292B26;
+}
+
+.price {
+    color: #596448;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   11. About Page
+======================================== */
 
 .about-section {
     background-color: #F4EBDD;
@@ -110,7 +541,7 @@ body > header {
     margin-top: 0;
 }
 
-/* Section headings */
+/* About headings */
 
 .about-section h2 {
     color: #596448;
@@ -212,7 +643,7 @@ body > header {
     font-style: italic;
 }
 
-/* Did You Know section */
+/* Did You Know */
 
 .about-aside {
     background-color: #596448;
@@ -239,7 +670,7 @@ body > header {
     font-size: 16px;
 }
 
-/* Team section */
+/* About Team */
 
 .about-team-grid {
     display: flex;
@@ -300,7 +731,6 @@ body > header {
     max-width: 340px;
     min-width: 0;
     padding: 20px;
-    box-sizing: border-box;
     background-color: #EEE5D5;
     border-top: 3px solid #BC7052;
     border-radius: 4px;
@@ -352,7 +782,7 @@ body > header {
     color: #BC7052;
 }
 
-/* Gallery */
+/* About Gallery */
 
 .about-gallery-grid {
     display: flex;
@@ -391,8 +821,178 @@ body > header {
     margin-top: 8px;
 }
 
-/* Footer */
 
+/* ========================================
+   12. Contact Page
+======================================== */
+
+/* Contact information */
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.contact-block {
+    flex: 1 1 350px;
+    padding: 30px;
+    background-color: #EEE5D5;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.contact-block h2 {
+    color: #596448;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+.contact-block p {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #292B26;
+}
+
+.contact-block a {
+    color: #596448;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-block a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+/* Help cards */
+
+.help-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.help-card {
+    flex: 1 1 300px;
+    min-width: 0;
+    padding: 25px;
+    background-color: #EEE5D5;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.help-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.help-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #596448;
+    font-size: 24px;
+}
+
+.help-card p {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.help-card .apply-btn {
+    display: inline-block;
+    background-color: #596448;
+    color: #F4EBDD;
+    padding: 11px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Poppins', Arial, sans-serif;
+    text-decoration: none;
+}
+
+.help-card .apply-btn:hover {
+    background-color: #BC7052;
+}
+
+/* Restaurant hours table */
+
+table {
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto 60px;
+    border-collapse: collapse;
+    background-color: #EEE5D5;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.restaurant-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #596448;
+    padding: 20px;
+}
+
+table th {
+    background-color: #596448;
+    color: #F4EBDD;
+    padding: 15px;
+    border: 1px solid #D8CCB9;
+}
+
+table td {
+    color: #292B26;
+    padding: 13px;
+    border: 1px solid #D8CCB9;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #F4EBDD;
+}
+
+table tbody tr:hover {
+    background-color: #E2D6C4;
+}
+
+/* Restaurant location */
+
+.restaurant-location {
+    text-align: center;
+    padding: 45px 20px;
+    margin: 40px auto;
+    background-color: #EEE5D5;
+    color: #596448;
+}
+
+.restaurant-location h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.restaurant-location address {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-style: normal;
+    line-height: 2;
+    color: #292B26;
+}
+
+
+/* ========================================
+   13. Shared Footer
+======================================== */
+
+footer,
 .site-footer {
     background-color: #292B26;
     color: #F4EBDD;
@@ -400,13 +1000,17 @@ body > header {
     padding: 20px;
 }
 
+footer p,
 .site-footer p {
     margin: 0;
     color: #F4EBDD;
     font-family: 'Poppins', Arial, sans-serif;
 }
 
-/* Tablet responsive layout */
+
+/* ========================================
+   14. Tablet Responsive Layout
+======================================== */
 
 @media (max-width: 900px) {
 
@@ -416,7 +1020,28 @@ body > header {
     }
 
     .nav-links {
-        gap: 10px;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .introduction {
+        padding: 60px 25px;
+    }
+
+    .featured-dishes {
+        padding: 50px 3%;
+    }
+
+    #featured-dishes,
+    #appetizers,
+    #main-course,
+    #salads,
+    #beverages {
+        padding: 20px 3%;
+        gap: 15px;
     }
 
     .about-section {
@@ -427,11 +1052,23 @@ body > header {
         gap: 25px;
     }
 
+    .help-cards {
+        gap: 15px;
+    }
+
+    .contact-details {
+        padding: 15px;
+    }
 }
 
-/* Mobile responsive layout */
+
+/* ========================================
+   15. Mobile Responsive Layout
+======================================== */
 
 @media (max-width: 600px) {
+
+    /* Navigation */
 
     .site-nav {
         flex-direction: column;
@@ -452,6 +1089,101 @@ body > header {
         padding: 6px;
         font-size: 14px;
     }
+
+    /* Home hero */
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 18px;
+    }
+
+    .hero .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .hero-content {
+        transform: none;
+    }
+
+    /* Introduction */
+
+    .introduction {
+        padding: 50px 20px;
+    }
+
+    /* Home featured dishes */
+
+    .featured-dishes {
+        padding: 45px 15px;
+    }
+
+    .dishes-container {
+        gap: 18px;
+    }
+
+    .dish-card {
+        flex: 1 1 100%;
+        max-width: 400px;
+    }
+
+    /* Reservation */
+
+    .reservation {
+        padding: 55px 20px;
+    }
+
+    /* Menu */
+
+    .menu-nav {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    #featured-dishes,
+    #appetizers,
+    #main-course,
+    #salads,
+    #beverages {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .featured-card,
+    .appetizers-card,
+    .main-course-card,
+    .salads-card,
+    .beverages-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .featured-card img,
+    .appetizers-card img,
+    .main-course-card img,
+    .salads-card img,
+    .beverages-card img {
+        height: 220px;
+    }
+
+    .menu-intro {
+        padding: 20px 15px;
+    }
+
+    /* About */
 
     .about-section {
         padding: 25px 15px;
@@ -509,15 +1241,51 @@ body > header {
         padding: 20px;
     }
 
+    /* Contact */
+
+    .hero:has(> h1) {
+        min-height: 0;
+        aspect-ratio: 2 / 1;
+    }
+
+    .contact-block,
+    .help-card {
+        flex: 1 1 100%;
+    }
+
+    table {
+        width: 95%;
+        font-size: 13px;
+    }
+
+    table th,
+    table td {
+        padding: 10px 6px;
+    }
+
+    .restaurant-title {
+        font-size: 24px;
+    }
+
+    .restaurant-location {
+        padding: 30px 15px;
+    }
+
 }
 
-/* Respect reduced motion preferences */
+
+/* ========================================
+   16. Accessibility - Reduced Motion
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
+
 }
