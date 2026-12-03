@@ -1,9 +1,304 @@
-/* Olive & Ember Project - Starter Styles */
-
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
-    padding: 0;
 }
 
-/* Add your styles here */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    background-color: #596448;
+    padding: 10px;
+    font-size: 17px;
+}
+
+.nav-links {
+    list-style-type: none;
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+}
+
+.site-nav a {
+    color: #F4EBDD;
+    padding-left: 70px;
+    padding-right: 70px;
+    font-family: 'Playfair Display', serif;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: #BC7052;
+    text-decoration: underline;
+}
+
+.about-section {
+    background-color: #F4EBDD;
+    color: #292B26;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-section h1,
+.about-section h2,
+.about-section h3 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 0;
+}
+
+.about-section h2 {
+    color: #596448;
+    font-size: 26px;
+    text-align: center;
+    border-top: 2px solid #BC7052;
+    border-bottom: 2px solid #BC7052;
+    padding: 8px 0;
+    max-width: 400px;
+    margin: 50px auto 30px;
+}
+
+.about-section h3 {
+    color: #292B26;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.about-section img:hover {
+    position: relative;
+    top: -6px;
+}
+
+.about-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    position: static;
+}
+
+.about-eyebrow {
+    color: #BC7052;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.about-header h1 {
+    color: #596448;
+    font-size: 38px;
+    border-bottom: 2px solid #BC7052;
+    max-width: 350px;
+    margin: 0 auto 16px;
+    padding-bottom: 8px;
+}
+
+.about-tagline {
+    font-size: 16px;
+    margin: 0;
+}
+
+.about-story {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.about-story-text {
+    flex: 1 1 420px;
+}
+
+.about-story-text h2 {
+    margin-top: 0;
+    max-width: 100%;
+    text-align: left;
+    border-top: none;
+}
+
+.about-story-media {
+    flex: 1 1 380px;
+    margin: 0;
+}
+
+.about-story-media img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-story-media figcaption {
+    font-size: 14px;
+    color: #596448;
+    text-align: center;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.about-aside {
+    background-color: #596448;
+    color: #F4EBDD;
+    padding: 25px 30px;
+    border-left: 5px solid #BC7052;
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+.about-aside h2 {
+    color: #F4EBDD;
+    border: none;
+    max-width: none;
+    margin: 0 0 8px;
+    padding: 0;
+    font-size: 22px;
+}
+
+.about-aside p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.about-team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about-team-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.about-team-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.about-team-role {
+    color: #BC7052;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.about-team-card p:last-child {
+    font-size: 15px;
+    margin: 0;
+}
+
+.about-values-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about-value-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-top: 2px solid #BC7052;
+    text-align: center;
+}
+
+.about-value-card h3 {
+    color: #596448;
+}
+
+.about-value-card p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.about-reviews-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about-review-card {
+    flex: 1 1 280px;
+    max-width: 340px;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    border-left: 3px solid #596448;
+}
+
+.about-review-card blockquote {
+    margin: 0 0 12px;
+    font-style: italic;
+    font-size: 15px;
+}
+
+.about-review-card blockquote p {
+    margin: 0;
+}
+
+.about-review-card figcaption {
+    font-size: 14px;
+    font-weight: 600;
+    color: #BC7052;
+}
+
+.about-gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.about-gallery-item {
+    flex: 1 1 230px;
+    max-width: 250px;
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.about-gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-gallery-item figcaption {
+    font-size: 14px;
+    color: #596448;
+    text-align: center;
+    margin-top: 8px;
+}
