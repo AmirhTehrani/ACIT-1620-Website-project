@@ -1,17 +1,4 @@
-
-/* Olive & Ember - Shared Website Styles */
-
-/* ========================================
-   1. General Styling
-======================================== */
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
+/* Olive & Ember Project - Starter Styles */
 
 body {
     margin: 0;
