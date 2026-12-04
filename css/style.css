@@ -1,4 +1,17 @@
-/* Olive & Ember Project - Starter Styles */
+
+/* Olive & Ember - Shared Website Styles */
+
+/* ========================================
+   1. General Styling
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
@@ -992,6 +1005,13 @@ footer p,
     margin: 0;
     color: #F4EBDD;
     font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* Booking Reservations */
+
+.reservation-form {
+    max-width: 950px;
+    margin: 50px auto;
 }
 
 
