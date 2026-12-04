@@ -7,7 +7,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="style.css">
     <title>Contacts & Reservations</title>
 </head>
 <body>
@@ -66,74 +65,85 @@
             </section>
         </div>
 
+        <section class="reservation-form">
+            <h2>Request a Reservation</h2>
+            <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
 
-        <table>
-            <caption class="restaurant-title">Restaurant Hours</caption>
-            <thead>
-                <tr>
-                    <th scope="col">Days</th>
-                    <th scope="col">Hours</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                <th scope="row">Monday</th>
-                <td>    
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="11:00am">12:00am</time>
-                </td>
-                </tr>
-                <tr>
-                <th scope="row">Tuesday</th>
-                <td>
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="12:00am">11:00am</time>
-                </td>
-                </tr>
-                <tr>
-                <th scope="row">Wednesday</th>
-                <td>
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="12:00am">11:00am</time>
-                </td>
-                </tr>
-                <tr>    
-                <th scope="row">Thursday</th>
-                <td>
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="12:00am">11:00am</time>
-                </td>
-                </tr>
-                <tr>
-                <th scope="row">Friday</th>
-                <td>
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="1:00am">1:00am</time>
-                </td>
-                </tr>
-                <tr>
-                <th scope="row">Saturday</th>
-                <td>
-                    <time datetime="11:00am">11:00am</time>
-                    -
-                    <time datetime="1:00am">1:00am</time>
-                </td>
-                </tr>
-                <tr>
-                <th scope="row">Sunday & Holidays</th>
-                <td>
-                    <time datetime="12:00pm">12:00pm</time>
-                    -
-                    <time datetime="7:00pm">7:00pm</time>
-                </td>
-                </tr>
-            </tbody>
-        </table>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="date">Date</label>
+                <input type="date" id="date">
+
+                <label for="guests">Number of guests</label>
+                <input type="number" id="guests" min="1" max="12">
+
+                <button type="submit">Send Request</button>
+            </form>
+        </section>
+        
+<table>
+    <caption class="restaurant-title">Restaurant Hours</caption>
+    <thead>
+        <tr>
+            <th scope="col">Days</th>
+            <th scope="col">Hours</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row">Monday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="00:00">12:00am</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Tuesday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="23:00">11:00pm</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Wednesday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="23:00">11:00pm</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Thursday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="23:00">11:00pm</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Friday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="01:00">1:00am</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Saturday</th>
+            <td>
+                <time datetime="11:00">11:00am</time> -
+                <time datetime="01:00">1:00am</time>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Sunday &amp; Holidays</th>
+            <td>
+                <time datetime="12:00">12:00pm</time> -
+                <time datetime="19:00">7:00pm</time>
+            </td>
+        </tr>
+    </tbody>
+</table>
         
         <section class="restaurant-location">
             <h2>Restaurant Location</h2>
@@ -141,6 +151,7 @@
                 1790 Beach Avenue<br>
                 Vancouver, BC V6G 1Y9
             </address>
+            <p><a href="https://www.google.com/maps/search/?api=1&query=1790+Beach+Avenue+Vancouver+BC" target="_blank" rel="noopener">View on Google Maps</a></p>
         </section>
     </main>
     <footer class="site-footer">
